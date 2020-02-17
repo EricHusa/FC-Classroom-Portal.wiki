@@ -1,4 +1,6 @@
-For development, we will work with local databases.
+# For development, we will work with local databases.
+
+## Initialization
 
 1. Install postgres
    * I used http://postgresapp.com/
@@ -23,3 +25,13 @@ For development, we will work with local databases.
     (env) server % python manage.py db upgrade
     ```
 
+## Workflow
+
+1. To make changes to db schemas, edit `models.py`
+
+2. If you make changes, you must migrate the db
+
+   ```sh
+    (env) server % python manage.py db migrate -m "optional message"
+    (env) server % python manage.py db upgrade
+    ```
