@@ -5,7 +5,7 @@
 1. Install postgres
    * I used http://postgresapp.com/
 2. Create a local database
-   * In a terminal, type the following 
+   * In a separate terminal, type the following 
 
    ```sh
     $ psql
@@ -14,15 +14,25 @@
 3. In your env terminal (from README) set your personal databaseURL
 
     ```sh
-    (env) server % export DATABASE_URL="postgresql://localhost/<name_of_database>"
+    export DATABASE_URL="postgresql://localhost/<name_of_database>"
     ```
 
 4. Migrate to update your db (make sure you have latest changes pulled from GH)
 
    ```sh
-    (env) server % python manage.py db init
-    (env) server % python manage.py db migrate
-    (env) server % python manage.py db upgrade
+    make create-db
+
+    # or
+
+    make db-init
+    make db-migrate
+    make db-upgrade
+
+    # or
+
+    python manage.py db init
+    python manage.py db migrate
+    python manage.py db upgrade
     ```
 
 ## Workflow
