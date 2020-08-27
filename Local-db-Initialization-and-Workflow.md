@@ -8,8 +8,8 @@
    * In a separate terminal, type the following 
 
    ```sh
-    $ psql
-    # create database <name_of_database>
+    psql
+    create database <name_of_database>
     ```
 3. In your env terminal (from README) set your personal databaseURL
 
