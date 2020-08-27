@@ -34,6 +34,7 @@
     python manage.py db migrate
     python manage.py db upgrade
     ```
+**Troubleshooting**: If you have problems updating or creating a database, try deleting the "migrations" folder and running `make create-db` again. You may also try just doing the `python manage.py db migrate` and `python manage.py db upgrade` commands.  
 
 ## Workflow
 
