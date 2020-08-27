@@ -1,13 +1,7 @@
 # Sever/
 Directory for backend built in with Flask
 
-* **config.py** -- Application settings
-* **dataHelper.py** -- To help with database migration and testing (in the future, low priority right now)
-* **requirements.txt** -- Filed used to install necessary dependencies
-* **server.py** -- Entry point for starting the backend instance
-* **_portal_**/**api.py** -- API endpoints
-* **_portal_**/**app.py** -- Instantiate Flask app, enable CORS, and register API and database
-* **_portal_**/**models.py** -- Data classes for the database
+-- Architecture coming soon --
 
 # Web/src
 Directory for the frontend built with Vue and Bootstrap
