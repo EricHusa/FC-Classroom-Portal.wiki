@@ -30,6 +30,7 @@ This document is to act as a sort of to-do list for the next stage of the projec
 * Verify genuine food computer ID from fopd api
 * Add authentication tokens
 * Add assignment deadlines
+* Create admin view
 
 ## Initial deployment
 * Begin changing environment to use cloud setup and CLI
